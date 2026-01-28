@@ -1,0 +1,103 @@
+#root {
+    margin: 16px;
+}
+
+
+
+.toast {
+    display: none;
+    opacity: 0;
+    position: absolute;
+    left: 50vw;
+    transform: translateX(-50%);
+    width: 360px;
+    text-align: center;
+    background-color: #445;
+    padding: 6px;
+    box-shadow: 0 0 12 #0005;
+    border-radius: 12px;
+    transition: opacity 300ms;
+}
+
+.credits {
+    color: whitesmoke;
+    border: 3px solid whitesmoke;
+    border-radius: 6px;
+    padding: 6px;
+    margin-left: 6px;
+    float: right;
+    transition: color 100ms;
+    transition: border 100ms;
+}
+
+.credits-wrapper {
+    width: 100%;
+    height: 60px;
+}
+
+.not-enough-credits {
+    border: 3px solid red;
+    color: red;
+    transition: color 100ms;
+    transition: border 100ms;
+    transition: color 100ms;
+    transition: border 100ms;
+}
+
+ul {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+li {
+    list-style: none;
+    margin: 8px;
+    padding: 8px;
+    border: whitesmoke 3px solid;
+    border-radius: 8px;
+}
+
+h4 {
+    font-size: 1.3em;
+    margin: 8px 0;
+}
+
+h5 {
+    margin: 0;
+}
+
+.title-block {
+    background-image: url("https://pages.git.generalassemb.ly/modular-curriculum-all-courses/react-state-management-lab/assets/reactville.png");
+    background-size: contain;
+    width: 800px;
+    aspect-ratio: 64/27;
+    place-self: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+
+    & p {
+        height: min-content;
+        margin:0;
+        padding: 12px;
+        color: white;
+        text-shadow: 0 0 3px #000f;
+        font-weight: 500;
+        background-image:linear-gradient(#0220, #0216 10%, #001f);
+    }
+    & p:hover {background-image:linear-gradient(#0220, #012d 5%, #001f);}
+}
+
+.show {
+    display: block;
+    transition: opacity 300ms;
+}
+
+.hide {
+    display: none;
+}
+
+.show-with-transition {
+    opacity: 1;
+    transition: opacity 300ms;
+}
